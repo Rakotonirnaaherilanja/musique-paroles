@@ -1,0 +1,39 @@
+MUSIQUE AVEC PAROLES - VERSION ANDROID
+======================================
+
+Comment obtenir l'application (APK) sans rien installer sur ton PC :
+
+1. Va sur https://github.com et crée un compte gratuit.
+
+2. Clique sur "+" (en haut à droite) puis "New repository".
+   - Nom : musique-paroles
+   - Choisis "Public" (gratuit et sans limite de temps de fabrication)
+   - Clique sur "Create repository"
+
+3. Clique sur "uploading an existing file".
+   Dézippe ce dossier, puis glisse TOUT son contenu dans la page :
+   main.py, buildozer.spec et le dossier .github
+   Clique ensuite sur "Commit changes".
+
+   Si le dossier .github n'est pas pris :
+   - "Add file" > "Create new file"
+   - Nom du fichier : .github/workflows/build.yml
+   - Colle le contenu du fichier build.yml, puis "Commit".
+
+4. Ouvre l'onglet "Actions". La fabrication démarre toute seule.
+   Elle dure environ 20 à 40 minutes et se fait sur les serveurs de GitHub
+   (elle ne consomme pas ton forfait). Tu peux fermer la page.
+
+5. Quand c'est vert : clique sur la fabrication, descends jusqu'à "Artifacts"
+   et télécharge "musique-paroles-apk" (environ 50 Mo).
+   Dézippe-le : tu obtiens le fichier .apk.
+
+6. Envoie l'APK sur ton téléphone et ouvre-le.
+   Autorise l'installation depuis "sources inconnues" si Android le demande.
+
+Utilisation :
+   Copie un lien YouTube, ouvre l'app, appuie sur "Télécharger".
+   La musique est enregistrée dans Music/musique_paroles avec ses paroles.
+
+Si la fabrication affiche une croix rouge, envoie une capture de l'erreur
+à Claude, il corrigera le fichier.
